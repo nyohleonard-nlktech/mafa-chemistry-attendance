@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/mafa-chemistry-attendance/main/assets/readme-banner.svg" alt="MAFA Chemistry Analytics — Education data · Streamlit · Pandas · Plotly" width="100%" />
+
+[![Live app](https://img.shields.io/badge/Live%20App-Open-0E7490?style=flat-square&logo=googlechrome&logoColor=white)](https://mafa-chemistry-attendance.streamlit.app/) [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/nyohleonard-nlktech/mafa-chemistry-attendance)
+
+</div>
+
 # MAFA Chemistry Attendance Analytics
 
 A Streamlit dashboard that parses an institution/student text dataset into a pandas DataFrame and presents attendance-oriented summary metrics and Plotly visualizations.
